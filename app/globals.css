@@ -1,0 +1,84 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@theme inline {
+  --color-primary: #2563EB;
+  --color-primary-light: #EFF6FF;
+  --color-accent-green: #10B981;
+  --color-text-heading: #1F2937;
+  --color-text-body: #4B5563;
+  --color-text-muted: #9CA3AF;
+  --color-border-light: #E5E7EB;
+  --color-bg-white: #FFFFFF;
+  --color-bg-dark: #1F2937;
+  --color-fg-white: #FFFFFF;
+  --font-sans: Inter, sans-serif;
+  --radius: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+}
+
+:root {
+  color-scheme: light;
+  --background: #FFFFFF;
+  --foreground: #1F2937;
+  --primary: #2563EB;
+  --primary-light: #EFF6FF;
+  --accent-green: #10B981;
+  --text-heading: #1F2937;
+  --text-body: #4B5563;
+  --text-muted: #9CA3AF;
+  --border-light: #E5E7EB;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-gray-900;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold;
+  }
+}
+
+@layer components {
+  .text-muted {
+    @apply text-gray-500;
+  }
+
+  .badge-accent {
+    @apply inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 text-emerald-600 text-sm font-medium;
+  }
+
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors duration-200;
+  }
+
+  .btn-primary-outline {
+    @apply inline-flex items-center justify-center px-6 py-3 border-2 border-blue-600 text-blue-600 font-semibold rounded-lg hover:bg-blue-50 transition-colors duration-200;
+  }
+
+  .gradient-section {
+    @apply bg-gradient-to-br from-blue-50 to-white;
+  }
+
+  .hero-section {
+    @apply bg-blue-50 rounded-3xl;
+  }
+
+  .card-base {
+    @apply rounded-xl border border-gray-200 bg-white shadow-sm transition-all duration-200;
+  }
+
+  .icon-badge {
+    @apply flex items-center justify-center w-12 h-12 rounded-full bg-blue-600 text-white;
+  }
+
+  .icon-badge-large {
+    @apply flex items-center justify-center w-16 h-16 rounded-full bg-blue-600 text-white;
+  }
+}
